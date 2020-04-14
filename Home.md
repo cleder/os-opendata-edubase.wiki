@@ -1,6 +1,8 @@
 # Useful links:
 https://osm.mathmos.net/schools/
 https://osm.mathmos.net/schools/progress/
-https://www.openstreetmap.org/user/CjMalone/diary/392510
-https://www.openstreetmap.org/user/alexkemp/diary/392612
 
+https://www.openstreetmap.org/user/CjMalone/diary/392510
+https://www.openstreetmap.org/user/alexkemp/diary/392540
+https://www.openstreetmap.org/user/alexkemp/diary/392612
+https://www.openstreetmap.org/user/alexkemp/diary/392705
