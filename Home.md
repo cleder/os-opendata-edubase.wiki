@@ -8,3 +8,4 @@ https://www.openstreetmap.org/user/alexkemp/diary/392612
 https://www.openstreetmap.org/user/alexkemp/diary/392705
 https://www.openstreetmap.org/user/alexkemp/diary/392796
 https://www.openstreetmap.org/user/alexkemp/diary/392842
+https://www.openstreetmap.org/user/alexkemp/diary/393038
